@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3NEED</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://i.pinimg.com/originals/51/ae/a3/51aea3393b8234a1e69d8713a0a58bc3.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #290000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #290000; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(32, 0, 3, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #290000; 
+            text-shadow: 0px 0px 8px #290000, 0px 0px 15px #290000, 0px 0px 25px #290000; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 2em; 
+            color: #290000; 
+            text-shadow: 0px 0px 8px #f5f5f5, 0px 0px 15px #270101, 0px 0px 25px #adadaf; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1282885745719246922/1423946493936537620/3NEED_1.gif?ex=690b0783&is=6909b603&hm=df1665f687bbf9b39d73f60acc8b609be2a7c6bc01002e13fc3159ffd7843446&">
+    </div>
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1282885745719246922/1435305405331800266/bff4c35079f74e00.mp3?ex=690b7bd3&is=690a2a53&hm=9b06f082844f471caf02d13d12a9745f50f83c99ef50caa3a468a8a7f9b41f10&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+ 
+    <div class="text">العموووووووووم مص زبي معالي عبود ومعالي عنيد ومعالي الدوسري والي مايمص يمصلي تم ولا مو تم >
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
